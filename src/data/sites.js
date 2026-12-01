@@ -8,7 +8,7 @@ export const sites = [
     },
     {
         id:1,
-        link:"photo.elliotlarsson.com",
+        link:"photos.elliotlarsson.com",
         title:"Fotografi",
         description:"Min fotosida med en samling bilder tagna av mig",
         color:"#f59e0b"
