@@ -1,13 +1,13 @@
 import { NavLink, Outlet } from "react-router-dom"
-
+import Header from "./Header"
+import "./layout.css"
 function Layout() {
   return (
     <>
-        <nav>
-            <NavLink to="/">Hem</NavLink>
-            <NavLink to="/om-mig">Om mig</NavLink>
-        </nav>
+      <Header/>
+      <main>
         <Outlet />
+      </main>
     </>
   )
 }
